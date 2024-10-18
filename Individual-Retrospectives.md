@@ -5,3 +5,5 @@ Luna Raithle: [link](https://docs.google.com/spreadsheets/d/1l0zgtctwdVgtKQrzu5V
 Morgane Magnin [link](https://docs.google.com/spreadsheets/d/1Zs9H0R11rctNrCUQ3DyPN8cMs3nj-_fhmz8KPU5PxoM/edit?usp=sharing)
 
 Leïla Hammi [link](https://docs.google.com/spreadsheets/d/1Bgj5m3vyt2hMMuhZfKGMFZTEinwhBho02K92pPGRTwQ/edit?usp=sharing)
+
+Sandro Lilljequist [link](https://docs.google.com/spreadsheets/d/1mlAM2T9Fn0raLG7g4Jz5GZCxGegN1lLPi2In_riJLIE/edit?usp=sharing)
