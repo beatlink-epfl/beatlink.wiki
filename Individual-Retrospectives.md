@@ -7,3 +7,5 @@ Morgane Magnin [link](https://docs.google.com/spreadsheets/d/1Zs9H0R11rctNrCUQ3D
 Leïla Hammi [link](https://docs.google.com/spreadsheets/d/1Bgj5m3vyt2hMMuhZfKGMFZTEinwhBho02K92pPGRTwQ/edit?usp=sharing)
 
 Sandro Lilljequist [link](https://docs.google.com/spreadsheets/d/1mlAM2T9Fn0raLG7g4Jz5GZCxGegN1lLPi2In_riJLIE/edit?usp=sharing)
+
+Eric Dall'Acqua [link](https://docs.google.com/spreadsheets/d/1wndYDLdiQzKFQ6SJKFegOhh2dUiW03Zv11AyPYtHu9c/edit?usp=sharing)
