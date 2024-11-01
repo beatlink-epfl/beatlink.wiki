@@ -1,4 +1,4 @@
-# S1
+# S2
 
 Arthur Wolf: [link](https://docs.google.com/spreadsheets/d/1ayp0QWBsFg4kJFwPEfTgz9gAhiE8MMFVvi_eZ09ibZM/edit?usp=sharing)
 
@@ -14,6 +14,6 @@ Eric Dall'Acqua [link](https://docs.google.com/spreadsheets/d/1wndYDLdiQzKFQ6SJK
 
 Mikhail Perevoznyk [link](https://docs.google.com/spreadsheets/d/1bQ2G8f84Dbpw-QBaEBWJffMemcQBTdDD7ncfAfC26Lk/edit?usp=sharing)
 
-# S2
+# S3
 
 Morgane Magnin [link](https://docs.google.com/spreadsheets/d/1mOq6xVSRmQGKl_m6liiGht6C-L9ySYYDS4S2be-3Avs/edit?usp=sharing)
